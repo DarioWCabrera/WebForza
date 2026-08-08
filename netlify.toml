@@ -1,0 +1,37 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/wp/tableros-electricos/"
+  to = "/#servicios"
+  status = 301
+
+[[redirects]]
+  from = "/wp/obras-industriales/"
+  to = "/#servicios"
+  status = 301
+
+[[redirects]]
+  from = "/wp/iluminacion/"
+  to = "/#servicios"
+  status = 301
+
+[[redirects]]
+  from = "/wp/mediciones-electricas/"
+  to = "/#servicios"
+  status = 301
+
+[[redirects]]
+  from = "/wp/automatizacion/"
+  to = "/#servicios"
+  status = 301
+
+[[redirects]]
+  from = "/wp/insumos-electricos/"
+  to = "/#servicios"
+  status = 301
+
+[[redirects]]
+  from = "/wp/contacto/"
+  to = "/#contacto"
+  status = 301
