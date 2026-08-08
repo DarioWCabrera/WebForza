@@ -437,3 +437,55 @@
     min-height: 260px;
   }
 }
+
+
+/* ===== V8: alineación correcta del menú móvil ===== */
+
+@media (max-width: 960px) {
+  .header__actions {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 720px) {
+  .header__inner {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+  }
+
+  .header__actions {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+  }
+
+  .menu-button {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    padding: 11px;
+    flex: 0 0 48px;
+  }
+
+  .menu-button span {
+    width: 24px;
+    height: 3px;
+    margin: 2.5px 0;
+    border-radius: 999px;
+  }
+}
+
+@media (max-width: 390px) {
+  .header__inner {
+    min-height: 72px;
+  }
+
+  .menu-button {
+    width: 46px;
+    height: 46px;
+    flex-basis: 46px;
+  }
+}

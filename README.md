@@ -131,3 +131,10 @@ También se reemplazó el símbolo provisional `F` del header y footer por la ma
   - 4 tarjetas horizontales.
   - mismo peso visual.
   - mejor recorte y sin una foto gigante estirada.
+
+
+## V8 — Corrección del header móvil
+
+- El botón hamburguesa queda alineado al borde derecho.
+- Se centra verticalmente respecto del logo.
+- Se normalizó el tamaño del botón y las líneas en celulares.
