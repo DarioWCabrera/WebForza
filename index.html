@@ -254,7 +254,9 @@
             <div>
               <small>Email</small>
               <strong>
-                <a href="mailto:ventas@tecnoforza.com.ar">ventas@tecnoforza.com.ar</a>
+                <a href="mailto:ventas@tecnoforza.com.ar?subject=Consulta desde la web de TECNOFORZA SRL">
+                  ventas@tecnoforza.com.ar
+                </a>
               </strong>
             </div>
             <div>
@@ -267,54 +269,30 @@
           <div class="form-row">
             <label>
               Nombre
-              <input
-                name="nombre"
-                type="text"
-                autocomplete="name"
-                required
-              >
+              <input name="nombre" type="text" autocomplete="name" required>
             </label>
 
             <label>
               Empresa
-              <input
-                name="empresa"
-                type="text"
-                autocomplete="organization"
-              >
+              <input name="empresa" type="text" autocomplete="organization">
             </label>
           </div>
 
           <div class="form-row">
             <label>
               Teléfono
-              <input
-                name="telefono"
-                type="tel"
-                inputmode="tel"
-                autocomplete="tel"
-                required
-              >
+              <input name="telefono" type="tel" inputmode="tel" autocomplete="tel" required>
             </label>
 
             <label>
               Email
-              <input
-                name="email"
-                type="email"
-                autocomplete="email"
-              >
+              <input name="email" type="email" autocomplete="email">
             </label>
           </div>
 
           <label>
             Consulta
-            <textarea
-              id="consulta"
-              name="consulta"
-              rows="5"
-              required
-            ></textarea>
+            <textarea id="consulta" name="consulta" rows="5" required></textarea>
           </label>
 
           <button class="button button--primary" type="submit">
@@ -342,10 +320,12 @@
       <div><strong>Grupo Tecnoforza</strong><a href="https://tsi-tecnoforza.netlify.app/">TSI Seguridad Industrial</a><a
           href="#contacto">Contacto comercial</a></div>
     </div>
-    <div class="container footer__bottom"><span>© <span id="year"></span> TECNOFORZA SRL</span><span>Tres Arroyos · Buenos Aires</span></div>
+    <div class="container footer__bottom"><span>© <span id="year"></span> TECNOFORZA SRL</span><span>Tres Arroyos ·
+        Buenos Aires</span></div>
   </footer>
 
-  <a class="whatsapp" href="https://wa.me/5492983459673?text=Hola%20TECNOFORZA%20SRL%2C%20quiero%20hacer%20una%20consulta."
+  <a class="whatsapp"
+    href="https://wa.me/5492983459673?text=Hola%20TECNOFORZA%20SRL%2C%20quiero%20hacer%20una%20consulta."
     target="_blank" rel="noopener"><span>✆</span><strong>WhatsApp</strong></a>
 
   <dialog id="service-dialog" class="service-dialog"><button class="dialog-close" aria-label="Cerrar">×</button>
