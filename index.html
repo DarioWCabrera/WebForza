@@ -9,6 +9,163 @@
   <title>TECNOFORZA SRL | Montaje y Mantenimiento Eléctrico y Electromecánico Industrial</title>
   <link rel="icon" type="image/png" href="assets/logo/favicon-forza.png">
   <link rel="stylesheet" href="styles.css">
+
+  <style>
+    /* === TSI Seguridad Industrial · identidad 2026 === */
+    :root {
+      --tsi-navy: #082750;
+      --tsi-navy-deep: #071f33;
+      --tsi-teal: #048b94;
+      --tsi-teal-light: #42c3c5;
+      --tsi-sky: #b9d2e6;
+      --tsi-ice: #dce7f3;
+    }
+
+    .tsi {
+      position: relative;
+      overflow: hidden;
+      background:
+        linear-gradient(135deg, var(--tsi-navy-deep) 0%, var(--tsi-navy) 54%, #0b5365 100%) !important;
+      color: #fff;
+    }
+
+    .tsi::before {
+      content: "";
+      position: absolute;
+      inset: auto -8% -58% auto;
+      width: 48%;
+      aspect-ratio: 1;
+      background: var(--tsi-teal);
+      transform: rotate(32deg);
+      opacity: .92;
+      pointer-events: none;
+    }
+
+    .tsi::after {
+      content: "";
+      position: absolute;
+      right: 15%;
+      bottom: -52%;
+      width: 34%;
+      aspect-ratio: 1;
+      background: var(--tsi-sky);
+      transform: rotate(32deg);
+      opacity: .20;
+      pointer-events: none;
+    }
+
+    .tsi .container {
+      position: relative;
+      z-index: 1;
+    }
+
+    .tsi .eyebrow {
+      color: var(--tsi-teal-light) !important;
+    }
+
+    .tsi h2 {
+      color: #fff !important;
+    }
+
+    .tsi p {
+      color: var(--tsi-ice) !important;
+      max-width: 680px;
+    }
+
+    .tsi .button--light {
+      background: var(--tsi-teal) !important;
+      border-color: var(--tsi-teal) !important;
+      color: #fff !important;
+      box-shadow: 0 12px 28px rgba(4, 139, 148, .24);
+    }
+
+    .tsi .button--light:hover {
+      background: #06a0aa !important;
+      border-color: #06a0aa !important;
+      transform: translateY(-2px);
+    }
+
+    .tsi__mark.tsi__mark--brand {
+      min-height: 280px;
+      padding: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255,255,255,.07) !important;
+      border: 1px solid rgba(185, 210, 230, .28) !important;
+      border-radius: 28px;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.06);
+      backdrop-filter: blur(6px);
+    }
+
+    .tsi__mark--brand a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      text-decoration: none;
+    }
+
+    .tsi__brand-logo {
+      display: block;
+      width: min(100%, 330px);
+      height: auto;
+      max-height: 250px;
+      object-fit: contain;
+      border-radius: 12px;
+    }
+
+    /* El acceso a TSI del header acompaña la nueva identidad sin cambiar TECNOFORZA SRL */
+    .catalog-link {
+      border-color: rgba(4, 139, 148, .35) !important;
+    }
+
+    .catalog-link span {
+      background: var(--tsi-teal-light) !important;
+      color: #ffffff !important;
+      border-color: var(--tsi-teal-light) !important;
+    }
+
+    .mobile-catalog {
+      color: var(--tsi-teal) !important;
+    }
+
+    /* Firma DC Web */
+    .footer__bottom {
+      flex-wrap: wrap;
+      gap: 10px 24px;
+    }
+
+    .footer__bottom .dc-web-credit a {
+      color: inherit;
+      font-weight: 800;
+      text-decoration: none;
+      transition: opacity .2s ease, color .2s ease;
+    }
+
+    .footer__bottom .dc-web-credit a:hover {
+      color: var(--tsi-teal-light);
+      opacity: 1;
+    }
+
+    @media (max-width: 780px) {
+      .tsi::before,
+      .tsi::after {
+        opacity: .14;
+      }
+
+      .tsi__mark.tsi__mark--brand {
+        min-height: 210px;
+        padding: 20px;
+      }
+
+      .tsi__brand-logo {
+        width: min(100%, 260px);
+        max-height: 190px;
+      }
+    }
+  </style>
+
 </head>
 
 <body>
@@ -168,7 +325,12 @@
             agrupada.</p><a class="button button--light" href="https://tsi-tecnoforza.netlify.app/">Abrir catálogo
             TSI</a>
         </div>
-        <div class="tsi__mark"><span>TSI</span><strong>TECNOFORZA</strong><small>Seguridad Industrial</small></div>
+        <div class="tsi__mark tsi__mark--brand">
+          <a href="https://tsi-tecnoforza.netlify.app/" aria-label="Abrir catálogo TSI Tecnoforza Seguridad Industrial">
+            <img class="tsi__brand-logo" src="assets/logo/TECNOFORZA-04.png"
+              alt="TSI Tecnoforza Seguridad Industrial">
+          </a>
+        </div>
       </div>
     </section>
 
@@ -320,8 +482,13 @@
       <div><strong>Grupo Tecnoforza</strong><a href="https://tsi-tecnoforza.netlify.app/">TSI Seguridad Industrial</a><a
           href="#contacto">Contacto comercial</a></div>
     </div>
-    <div class="container footer__bottom"><span>© <span id="year"></span> TECNOFORZA SRL</span><span>Tres Arroyos ·
-        Buenos Aires</span></div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> TECNOFORZA SRL</span>
+      <span>Tres Arroyos · Buenos Aires</span>
+      <span class="dc-web-credit">Diseñado y desarrollado por
+        <a href="https://dariocabrera-dev.netlify.app/" target="_blank" rel="noopener noreferrer">DC Web</a>
+      </span>
+    </div>
   </footer>
 
   <a class="whatsapp"
